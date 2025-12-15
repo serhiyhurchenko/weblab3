@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="page-header container">
+    <div class="top-info">
+        <!-- Блок 1 -->
+        <div class="info-block">
+            <div class="info-img-wrapper">
+                <img src="images/1.png" alt="Портрет молодого Пікассо">
+            </div>
+            <div class="info-text">
+                <p>
+                    Пабло Пікассо народився в місті Малага, Іспанія, у сім'ї художника Хосе Руїса і Бласко та Марії Пікассо і Лопес. Його надзвичайний талант до малювання проявився з раннього дитинства. Вже у 13 років він вразив екзаменаторів Барселонської академії мистецтв, а згодом продовжив навчання у Королівській академії Сан-Фернандо в Мадриді.
+                </p>
+                <p>
+                    Проте, академічне навчання швидко набридло молодому генію, і він залишив його, віддавши перевагу самостійному вивченню робіт великих іспанських майстрів, таких як Веласкес та Гойя, у знаменитому музеї Прадо.
+                </p>
+            </div>
+        </div>
+
+        <!-- Блок 2 -->
+        <div class="info-block reverse-layout">
+            <div class="info-img-wrapper">
+                <img src="images/2.jpg" alt="Картина в стилі кубізму">
+            </div>
+            <div class="info-text">
+                <p>
+                    Переломним моментом у творчості Пікассо та в усьому світовому мистецтві стала його робота над картиною "Авіньйонські дівчата" (1907). Ця картина, що зображує деформовані фігури в спрощеному просторі, поклала початок новому авангардному напрямку — кубізму.
+                </p>
+                <p>
+                    Разом зі своїм другом і колегою Жоржем Браком, Пікассо розробив цей унікальний художній стиль, у якому тривимірні об’єкти аналітично розкладалися на сукупність геометричних площин і об’ємів, поєднаних у єдиній композиції. Художники прагнули показати предмет не з одного ракурсу, а одночасно з кількох точок зору, створюючи відчуття багатовимірності. Такий підхід зруйнував усталене уявлення про перспективу й простір у мистецтві, відкривши шлях до розвитку абстрактного живопису та численних експериментальних течій майбутнього.
+                </p>
+            </div>
+        </div>
+
+        <!-- Блок 3 -->
+        <div class="info-block">
+            <div class="info-img-wrapper">
+                <img src="images/3.jpg" alt="Фото Пікассо за роботою">
+            </div>
+            <div class="info-text">
+                <p>Протягом свого довгого життя Пікассо продовжував експериментувати. У 1937 році, у відповідь на бомбардування баскського міста, він створив одне з найвідоміших антивоєнних полотен — "Герніка", яке стало символом страждань мирного населення під час війни.</p>
+                <p>У пізні роки він звернувся до кераміки, скульптури та графіки, залишаючись продуктивним до самої смерті. Його спадщина налічує десятки тисяч робіт, а його вплив на сучасне мистецтво є неоціненним.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Адаптивні картки -->
+    <div class="cards-wrapper">
+        <div class="cards-section">
+            <div class="card card-1">
+                <img src="images/card1.png" alt="Картка 1">
+            </div>
+            <div class="card card-2">
+                <img src="images/card2.png" alt="Картка 2">
+            </div>
+            <div class="card card-3">
+                <img src="images/card3.png" alt="Картка 3">
+            </div>
+        </div>
+    </div>
+</header>
+
+<nav class="sticky-nav">
+    <ul>
+        <li><a href="index.html">На головну</a></li>
+        <li><a href="#register-form">Форма реєстрації</a></li>
+        <li><a href="#login-form">Форма входу</a></li>
+        <li><a href="#feedback-form">Форма зворотного зв'язку</a></li>
+    </ul>
+</nav>
+
+<main class="container">
+
+    <section id="register-form" class="form-container register-container">
+        <h2>Форма реєстрації</h2>
+        <form>
+            <div class="avatar-container">
+                <label for="avatar-upload">Завантажити фото:</label>
+                <input type="file" id="avatar-upload" name="avatar" accept="image/*">
+            </div>
+
+            <!-- Grid для форми -->
+            <div class="form-grid">
+                <div class="form-column">
+                    <label for="name">Ім’я:</label>
+                    <input type="text" id="name" name="name" placeholder="Ім'я" required>
+
+                    <label for="surname">Прізвище:</label>
+                    <input type="text" id="surname" name="surname" placeholder="Прізвище" required>
+
+                    <fieldset>
+                        <legend>Стать:</legend>
+                        <input type="radio" id="male" name="gender" value="male">
+                        <label for="male" class="inline-label">Чоловіча</label>
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for="female" class="inline-label">Жіноча</label>
+                    </fieldset>
+
+
+                    <label for="birthdate">Дата народження:</label>
+                    <input type="date" id="birthdate" name="birthdate">
+                </div>
+
+                <div class="form-column">
+                    <label for="country">Країна проживання:</label>
+                    <select id="country" name="country">
+                        <option value="">Оберіть країну проживання</option>
+                        <option value="ukraine">Україна</option>
+                        <option value="poland">Польща</option>
+                        <option value="germany">Німеччина</option>
+                        <option value="usa">США</option>
+                    </select>
+
+                    <label for="phone">Номер телефону:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+38(XXX)XXX-XX-XX" pattern="\+38\(\d{3}\)\d{3}-\d{2}-\d{2}">
+
+                    <label for="social">Соцмережа:</label>
+                    <input type="url" id="social" name="social" placeholder="Посилання на соцмережу">
+
+                    <label for="email">Електронна пошта:</label>
+                    <input type="email" id="email" name="email" placeholder="Ел. пошта" required>
+
+                    <label for="password">Пароль:</label>
+                    <input type="password" id="password" name="password" placeholder="Пароль" required>
+                </div>
+            </div>
+            <div class="form-footer">
+                <div class="terms">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms" class="inline-label">Чи згідні Ви з умовами?</label>
+                </div>
+                <div class="form-buttons">
+                    <button type="submit">Зареєструватися</button>
+                    <button type="reset">Відміна</button>
+                </div>
+            </div>
+        </form>
+    </section>
+
+    <!-- Форма входу повернута -->
+    <section id="login-form" class="form-container login-container">
+        <h2>Форма входу</h2>
+        <form>
+            <label for="login-user">Логін:</label>
+            <input type="text" id="login-user" name="login_user" required>
+
+            <label for="login-pass">Пароль:</label>
+            <input type="password" id="login-pass" name="login_pass" required>
+
+            <button type="submit">Вхід</button>
+        </form>
+    </section>
+
+    <section id="feedback-form" class="form-container feedback-container">
+        <h2>Форма зворотного зв'язку</h2>
+        <form>
+            <div class="feedback-grid">
+                <div class="feedback-inputs">
+                    <label for="feedback-name">Ім’я:</label>
+                    <input type="text" id="feedback-name" name="feedback_name" required>
+
+                    <label for="feedback-email">Ел. пошта:</label>
+                    <input type="email" id="feedback-email" name="feedback_email" required>
+
+                    <label for="feedback-subject">Тема повідомлення:</label>
+                    <select id="feedback-subject" name="feedback_subject">
+                        <option value="general">Загальне питання</option>
+                        <option value="proposal">Пропозиція</option>
+                        <option value="bug">Повідомити про помилку</option>
+                    </select>
+                </div>
+                <div class="feedback-textarea">
+                    <label for="message">Повідомлення:</label>
+                    <textarea id="message" name="message" rows="7"></textarea>
+                </div>
+            </div>
+            <button type="submit">Відправити</button>
+        </form>
+    </section>
+</main>
+
+<footer class="page-footer">
+    <p>Посилання на джерела</p>
+    <div class="social-links">
+        <a href="https://en.wikipedia.org/wiki/Pablo_Picasso" target="_blank" class="social-icon">
+            <img src="images/w.png" alt="Wikipedia">
+        </a>
+        <a href="https://www.britannica.com/biography/Pablo-Picasso" target="_blank" class="social-icon">
+            <img src="images/b.png" alt="Britannica">
+        </a>
+        <a href="https://www.wikiart.org/" target="_blank" class="social-icon">
+            <img src="images/wk.png" alt="WikiArt">
+        </a>
+    </div>
+</footer>
+
+</body>
+</html>

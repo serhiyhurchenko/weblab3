@@ -1,0 +1,332 @@
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+   
+    background: linear-gradient(to bottom, #f4f4f4, #e2e2e2);
+}
+
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+h1, h2, h3 { text-align: center; }
+blockquote {
+    font-family: "Calisto MT", serif;
+    font-style: italic;
+    text-align: center;
+    font-size: 1.2rem;
+    margin: 20px;
+    padding: 10px;
+    background: rgba(0,0,0,0.05);
+    border-radius: 4px;
+}
+
+header, main, footer, .form-container {
+    max-width: 100%; /* Mobile first */
+    margin: 20px auto;
+    padding: 15px; /* Трохи менше для мобільного */
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+
+nav {
+    background-color: #333;
+    padding: 10px 0;
+    margin-bottom: 20px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+
+nav a:hover {
+    background-color: #555;
+}
+
+.sticky-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+.bio-wrapper {
+    display: flex;
+    flex-direction: column; 
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+
+.fun-fact {
+    background-color: #a5c0d8;
+    border-left: 4px solid #3498db;
+    padding: 15px;
+    border-radius: 4px;
+    margin: 15px 0;
+    width: 100%; 
+}
+
+
+.blue-period { color: blue; font-weight: bold; }
+.pink-period { color: deeppink; font-weight: bold; }
+
+
+.gallery {
+    display: grid;
+   
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 10px 0;
+}
+
+.gallery-item {
+    margin: 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+figcaption {
+    padding: 10px;
+    text-align: center;
+    background: #f9f9f9;
+}
+
+
+.table-container {
+    overflow-x: auto; 
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 500px; 
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+thead { background-color: #3498db; color: #fff; }
+
+
+.info-block {
+    display: flex;
+    flex-direction: column; 
+    gap: 20px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 20px;
+}
+
+.info-img-wrapper {
+    margin: 0 auto;
+    max-width: 300px;
+}
+
+
+.cards-wrapper {
+    display: flex;
+    justify-content: center;
+    overflow: hidden; 
+    padding: 20px 0;
+}
+
+.cards-section {
+    position: relative;
+    height: 220px;
+    width: 300px; 
+}
+
+.card {
+    position: absolute;
+    width: 150px;
+    height: 200px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card img { height: 100%; width: 100%; object-fit: cover; }
+.card-1 { left: 10%; transform: rotate(-10deg); z-index: 1; background-color: #e3f2fd; }
+.card-2 { left: 50%; transform: translateX(-50%) rotate(5deg); z-index: 2; background-color: #e8f5e9; }
+.card-3 { right: 10%; transform: rotate(10deg); z-index: 1; background-color: #fff3e0; }
+
+  
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+button:hover { background-color: #218838; }
+button[type="reset"] { background-color: #6c757d; }
+
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 20px;
+}
+
+
+.feedback-grid {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 20px;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+
+footer { text-align: center; }
+.footer-container {
+    display: flex;
+    flex-direction: column; /* Mobile */
+    gap: 10px;
+    align-items: center;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.social-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background-color: #acacac;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+.social-icon img { width: 20px; height: 20px; }
+.social-icon:hover { background-color: #3498db; }
+
+
+/* =========================================
+   10. MEDIA QUERIES (BREAKPOINTS)
+   ========================================= */
+
+/* --- TABLET (min-width: 768px) --- */
+@media (min-width: 768px) {
+    
+    header, main, footer, .form-container {
+        max-width: 90%;
+    }
+
+   
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+    }
+    nav a { width: auto; }
+
+    
+    .bio-wrapper {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+    .bio-image {
+        flex: 0 0 40%; 
+        margin-right: 20px;
+    }
+
+    
+    .info-block {
+        flex-direction: row;
+        align-items: center;
+    }
+   
+    .reverse-layout {
+        flex-direction: row-reverse;
+    }
+
+    .info-img-wrapper {
+        flex: 0 0 200px; 
+    }
+
+    /* Форми в 2 колонки */
+    .form-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .feedback-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* Футер в рядок */
+    .footer-container {
+        flex-direction: row;
+        justify-content: center;
+        gap: 40px;
+    }
+}
+
+/* --- DESKTOP (min-width: 1024px) --- */
+@media (min-width: 1024px) {
+    
+    header, main, footer, .form-container {
+        max-width: 960px;
+    }
+
+    
+    .fun-fact {
+        float: right;
+        width: 250px;
+        margin-left: 20px;
+        margin-top: 0;
+    }
+
+    
+    body { font-size: 18px; }
+}
